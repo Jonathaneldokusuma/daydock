@@ -19,6 +19,23 @@
 
 DayDock adalah prototipe aplikasi note + jadwal + widget produktivitas untuk desktop dan mobile. Fokusnya simple: cepat menulis note, melihat agenda hari ini, dan tetap punya tampilan widget yang enak dilihat.
 
+## Download
+
+> Catatan: file untuk laptop/PC biasanya `.exe`, sedangkan untuk HP Android biasanya `.apk` atau `.aab`.
+
+<p align="center">
+  <a href="https://github.com/Jonathaneldokusuma/daydock/releases/latest/download/DayDock-Setup.exe">
+    <img src="https://img.shields.io/badge/Download_Windows_EXE-4F46E5?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE" />
+  </a>
+  <a href="https://github.com/Jonathaneldokusuma/daydock/releases/latest/download/DayDock.apk">
+    <img src="https://img.shields.io/badge/Download_Android_APK-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+  </a>
+</p>
+
+<p align="center">
+  <small>Link di atas akan aktif setelah file build diunggah ke GitHub Releases.</small>
+</p>
+
 ## Fitur
 
 - Dashboard harian dengan ringkasan note dan jadwal
@@ -53,6 +70,15 @@ Reminder dan ringkasan tetap terlihat
 ```bash
 npx serve .
 ```
+
+## Status Build
+
+Saat ini repo ini masih berisi prototype web. Kalau kamu mau file unduhan beneran, langkah berikutnya adalah membuat build terpisah untuk:
+
+- Windows desktop: menghasilkan `.exe`
+- Android mobile: menghasilkan `.apk`
+
+Setelah itu file-nya bisa diunggah ke `GitHub Releases`, dan tombol download di atas akan langsung bisa dipakai.
 
 ## Struktur Singkat
 
